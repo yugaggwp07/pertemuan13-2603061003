@@ -1,0 +1,37 @@
+[
+  {
+    "kode": "K01",
+    "menu": "Nasi Goreng",
+    "porsi_terjual": 42,
+    "harga": 15000,
+    "pendapatan": 630000
+  },
+  {
+    "kode": "K02",
+    "menu": "Mi Ayam, Bakso",
+    "porsi_terjual": 36,
+    "harga": 18000,
+    "pendapatan": 648000
+  },
+  {
+    "kode": "K03",
+    "menu": "Es Teh – Jumbo",
+    "porsi_terjual": 120,
+    "harga": 5000,
+    "pendapatan": 600000
+  },
+  {
+    "kode": "K04",
+    "menu": "Bubur Pedas, Telur Asin",
+    "porsi_terjual": 28,
+    "harga": 20000,
+    "pendapatan": 560000
+  },
+  {
+    "kode": "K05",
+    "menu": "Choi Pan",
+    "porsi_terjual": 64,
+    "harga": 3000,
+    "pendapatan": 192000
+  }
+]
